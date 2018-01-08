@@ -16,5 +16,3 @@ View the web app [HERE](https://share.gdgmoi.com)
 Follow Project [PWA Fire](https://twitter.com/pwafire) on [Twitter](https://twitter.com/pwafire). Get Live Help on our [Slack Workspace](https://join.slack.com/t/pwafire/shared_invite/enQtMjk1MjUzNDY5NDkyLWQzYTFhOTNjMTU2NzBjMTBhMjZkNDJkOTY0YzgxYWViNTI4YzgyZDUxNGIyYzlkM2RiZjc2NTAwMzRhMmZkZmI). 
 ## License
 See the [LICENSE](https://github.com/mayeedwin/pwafire/blob/master/LICENSE) file. 
-***
-
