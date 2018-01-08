@@ -14,5 +14,10 @@ Project [PWA Fire](https://twitter.com/pwafire) is an open source *progressive w
 
 ## Join the conversation 
 Follow Project [PWA Fire](https://twitter.com/pwafire) on [Twitter](https://twitter.com/pwafire). Get Live Help on our [Slack Workspace](https://join.slack.com/t/pwafire/shared_invite/enQtMjk1MjUzNDY5NDkyLWQzYTFhOTNjMTU2NzBjMTBhMjZkNDJkOTY0YzgxYWViNTI4YzgyZDUxNGIyYzlkM2RiZjc2NTAwMzRhMmZkZmI). 
+
+| Channel | Link |
+| --- | --- |
+| Live Twitter Chat | [Tweet us](https://twitter.com/pwafire) on [Twitter](https://twitter.com/pwafire) |
+| Slack Workspace | [Join Workspace](https://join.slack.com/t/pwafire/shared_invite/enQtMjk1MjUzNDY5NDkyLWQzYTFhOTNjMTU2NzBjMTBhMjZkNDJkOTY0YzgxYWViNTI4YzgyZDUxNGIyYzlkM2RiZjc2NTAwMzRhMmZkZmI)|
 ## License
 See the [LICENSE](https://github.com/mayeedwin/pwafire/blob/master/LICENSE) file. 
