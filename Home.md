@@ -6,12 +6,12 @@
 Project [PWA Fire](https://twitter.com/pwafire) is an open source *progressive web app* **javascript** and **json** [Bundle](https://github.com/mayeedwin/pwafire) developed by [Maye Edwin](https://maye.gdgmoi.com) that allows you to convert your website into a *progressive web app* or build one in a few. It is the most simplest way you can ever convert your web app or website into a 100% [Progressive Web App](https://www.linkedin.com/pulse/what-progressive-web-app-get-started-now-canaan-maye-edwin/) and still have some fun with the code. It doesn't make you a lazy code beast.
 
 ## View Progressive Web Apps Built with Project PWA Fire
-### 1. Impala Developers 
-View the web app [HERE](https://impaladevelopers.com)
-### 2. Project Maye Edwin PWA
-View the web app [HERE](https://maye.gdgmoi.com)
-### 3. Share Your Story
-View the web app [HERE](https://share.gdgmoi.com)
+| Progressive Web App | Web App Link
+| --- | --- |
+| Impala Developers | [View](https://impaladevelopers.com) |
+| Project Maye Edwin PWA | [View](https://maye.gdgmoi.com) |
+| Share Your Story | [View](https://share.gdgmoi.com) |
+
 ## Join the conversation 
 Follow Project [PWA Fire](https://twitter.com/pwafire) on [Twitter](https://twitter.com/pwafire). Get Live Help on our [Slack Workspace](https://join.slack.com/t/pwafire/shared_invite/enQtMjk1MjUzNDY5NDkyLWQzYTFhOTNjMTU2NzBjMTBhMjZkNDJkOTY0YzgxYWViNTI4YzgyZDUxNGIyYzlkM2RiZjc2NTAwMzRhMmZkZmI). 
 ## License
