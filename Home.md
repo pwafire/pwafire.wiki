@@ -13,6 +13,7 @@ Project [PWA Fire](https://twitter.com/pwafire) is an open source *progressive w
 | Impala Developers | [View Now](https://impaladevelopers.com) |
 | Project Maye Edwin PWA | [View Now](https://maye.gdgmoi.com) |
 | Share Your Story | [View Now](https://share.gdgmoi.com) |
+| GDG Kenya | [View Now](https://gdgkenya.org)
 
 ## Join the conversation 
 Follow Project [PWA Fire](https://twitter.com/pwafire) on [Twitter](https://twitter.com/pwafire). Get Live Help on our [Slack Workspace](https://join.slack.com/t/pwafire/shared_invite/enQtMjk1MjUzNDY5NDkyLWQzYTFhOTNjMTU2NzBjMTBhMjZkNDJkOTY0YzgxYWViNTI4YzgyZDUxNGIyYzlkM2RiZjc2NTAwMzRhMmZkZmI). 
