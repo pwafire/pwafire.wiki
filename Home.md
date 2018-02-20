@@ -10,7 +10,6 @@ Project [PWA Fire](https://twitter.com/pwafire) is an open source *progressive w
 ## View Progressive Web Apps Built with Project PWA Fire
 | Progressive Web App | Web App Link
 | --- | --- |
-| Impala Developers | [View Now](https://impaladevelopers.com) |
 | Project Maye Edwin PWA | [View Now](https://maye.gdgmoi.com) |
 | Share Your Story | [View Now](https://share.gdgmoi.com) |
 | GDG Kenya | [View Now](https://gdgkenya.org)
