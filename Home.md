@@ -21,6 +21,6 @@ Follow Project [PWA Fire](https://twitter.com/pwafire) on [Twitter](https://twit
 | Communication Channel | Talk to us |
 | --- | --- |
 | Live Twitter Chat | [Tweet us](https://twitter.com/pwafire) |
-| Slack Workspace | [Join Workspace](http://bit.ly/2H0rMWU) |
+| Slack Workspace | [Join Workspace](http://bit.ly/2oPNK7S) |
 ## License
 See the [LICENSE](https://github.com/mayeedwin/pwafire/blob/master/LICENSE) file. 
