@@ -16,7 +16,7 @@ PWA Fire PWA | [View Now](https://pwafire.org) |
 GDG Kenya | [View Now](https://gdgkenya.org) |
 
 ## Join the conversation 
-Follow Project [PWA Fire](https://twitter.com/pwafire) on [Twitter](https://twitter.com/pwafire). Get Live Help on our [Slack Workspace](https://join.slack.com/t/pwafire/shared_invite/enQtMjk1MjUzNDY5NDkyLWQzYTFhOTNjMTU2NzBjMTBhMjZkNDJkOTY0YzgxYWViNTI4YzgyZDUxNGIyYzlkM2RiZjc2NTAwMzRhMmZkZmI). 
+Follow Project [PWA Fire](https://twitter.com/pwafire) on [Twitter](https://twitter.com/pwafire). Get Live Help on our [Slack Workspace](http://bit.ly/2oPNK7S). 
 
 | Communication Channel | Talk to us |
 | --- | --- |
