@@ -1,4 +1,4 @@
-## [Project PWA Fire](https://mayeedwin.github.io/pwafire/)
+## [Project PWA Fire](https://pwafire.org/developer/)
 
 [![PWA Fire Logo](https://github.com/mayeedwin/pwafire/blob/master/_layouts/pwafirebannerlogo.png)](https://github.com/mayeedwin/pwafire)
 
