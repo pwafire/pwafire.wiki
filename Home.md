@@ -10,10 +10,11 @@ Project [PWA Fire](https://twitter.com/pwafire) is an open source *progressive w
 ## View Progressive Web Apps Built with Project PWA Fire
 | Progressive Web App | Web App Link
 | --- | --- |
-Project Maye PWA | [View Now](https://maye.gdgmoi.com) |
-Share Your Story | [View Now](https://share.gdgmoi.com) |
-PWA Fire PWA | [View Now](https://pwafire.org) |
-GDG Kenya | [View Now](https://gdgkenya.org) |
+| Project Maye PWA | [View Now](https://maye.gdgmoi.com) |
+| PWAFire.Org | [View Now](https://pwafire.org) |
+| GDG Kenya | [View Now](https://gdgkenya.org) |
+| GDG Jalandhar | [View Now](https://gdgjalandhar.com) |
+| I/O Extended Eldoret | [View Now](https://io.gdgmoi.com) |
 
 ## Join the conversation 
 Follow Project [PWA Fire](https://twitter.com/pwafire) on [Twitter](https://twitter.com/pwafire). Get Live Help on our [Slack Workspace](http://bit.ly/2oPNK7S). 
