@@ -16,4 +16,5 @@ Current Status [ 👍 ]
 
 * [Native App Install Banner](https://github.com/mayeedwin/pwafire/issues/33)
 
-* Propose your Feature by [Creating an Issue](https://github.com/mayeedwin/pwafire/issues/new)
+***
+Propose your Feature by [Creating an Issue](https://github.com/mayeedwin/pwafire/issues/new)
