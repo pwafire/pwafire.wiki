@@ -1,1 +1,1 @@
-Donate a star, like, follow and contribute in any way. Be sure to use **Project PWA Fire**. If you use [PWA Fire Bubdle](https://pwafire.org/developer/codelabs/pwafire/), kindly let us know. JUST simply [Tweet us](https://twitter.com/pwafire).
+Donate a star, like, follow and contribute in any way. Be sure to use **Project PWAFire.Org**. If you use [PWA Fire Bundle](https://pwafire.org/developer/codelabs/pwafire/), kindly let us know. JUST simply [Tweet us](https://twitter.com/pwafire).
