@@ -7,7 +7,7 @@
 
 * [Web Manifest Generator Tool](https://pwafire.org/developer/tools/get-manifest/) 
 
-* [Browser Compatiblity Test Tool](https://pwafire.org/developer/tools/browser-test/) 
+* [Browser Compatibility Test Tool](https://pwafire.org/developer/tools/browser-test/) 
 
 * [Workbox Service Worker - NPM](https://github.com/mayeedwin/workbox-service-worker/) 
 
