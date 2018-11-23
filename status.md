@@ -1,4 +1,4 @@
-Current Status [ 👍 ]
+**### Current Status [ 👍 ]**
 ***
 
 * [Offline Capabilities and Add to Homescreen](https://github.com/mayeedwin/pwafire/projects/1)
