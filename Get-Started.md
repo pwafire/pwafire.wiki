@@ -3,9 +3,6 @@
 [![PWA Fire Logo](https://github.com/mayeedwin/pwafire/blob/master/_layouts/pwafirebannerlogo.png)](https://github.com/mayeedwin/pwafire)
 
 >Build amazing Progressive Web App/First Eexperiences. Github latest release version availabe [HERE](https://github.com/mayeedwin/pwafire/releases)
-
-### Get Started with PWA Fire Bundle
-
 ## View Progressive Web Apps Built with Project PWA Fire
 | Progressive Web App | Web App Link
 | --- | --- |
