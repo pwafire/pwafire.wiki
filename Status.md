@@ -1,7 +1,9 @@
 ### **Current Status [ 👍 ]**
 ***
 
-* [Offline Capabilities and Add to Homescreen](https://github.com/mayeedwin/pwafire/projects/1)
+* [Offline Capabilities](https://github.com/mayeedwin/pwafire/projects/1)
+
+* [Add to Homescreen](https://github.com/mayeedwin/pwafire/projects/1)
 
 * [Push notification add-on](https://github.com/mayeedwin/pwafire/projects/1)
 
