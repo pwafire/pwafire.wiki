@@ -13,7 +13,7 @@
 
 * [Workbox](https://developers.google.com/web/tools/workbox/) 
 
-* [Background Sync Add](https://github.com/mayeedwin/pwafire/tree/master/pwafire-bundle/background-sync) 
+* [Background Sync](https://github.com/mayeedwin/pwafire/tree/master/pwafire-bundle/background-sync) 
 
 * [Native App Install Banner](https://github.com/mayeedwin/pwafire/issues/33)
 
