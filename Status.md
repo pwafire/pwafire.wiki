@@ -17,5 +17,9 @@
 
 * [Native App Install Banner](https://github.com/mayeedwin/pwafire/issues/33)
 
+* [Badging API Add (Beta)](https://github.com/mayeedwin/pwafire/tree/master/bundle/badging)
+
+* Propose your Feature by [Creating an Issue](https://github.com/mayeedwin/pwafire/issues/new)
+
 ***
 Propose your Feature by [Creating an Issue](https://github.com/mayeedwin/pwafire/issues/new)
