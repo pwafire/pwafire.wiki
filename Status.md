@@ -11,7 +11,7 @@
 
 * [Browser Compatibility Test Tool](https://pwafire.org/developer/tools/browser-test/) 
 
-* [Workbox](https://developers.google.com/web/tools/workbox/) 
+* [Workbox Kit](https://developers.google.com/web/tools/workbox/) 
 
 * [Background Sync](https://github.com/mayeedwin/pwafire/tree/master/pwafire-bundle/background-sync) 
 
