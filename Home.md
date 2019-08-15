@@ -1,1 +1,1 @@
-Welcome to the pwafire wiki!
+Welcome to the `pwafire wiki!`
